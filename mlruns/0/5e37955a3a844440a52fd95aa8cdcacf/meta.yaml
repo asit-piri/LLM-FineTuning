@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/finetuning/finetuing/mlruns/0/5e37955a3a844440a52fd95aa8cdcacf/artifacts
+end_time: 1756803787470
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 5e37955a3a844440a52fd95aa8cdcacf
+run_name: capable-auk-759
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756803787393
+status: 3
+tags: []
+user_id: scl

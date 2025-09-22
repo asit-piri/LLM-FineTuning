@@ -1,0 +1,20 @@
+{
+  "base_model": "microsoft/DialoGPT-small",
+  "model_key": "dialo-small",
+  "model_size": "117M",
+  "description": "Small, fast, good for testing",
+  "lora_config": {
+    "r": 8,
+    "alpha": 16,
+    "dropout": 0.05
+  },
+  "training_config": {
+    "epochs": 1,
+    "max_length": 128,
+    "total_steps": 1692
+  },
+  "results": {
+    "average_loss": 1.4065252894240632,
+    "final_loss": 1.3120213747024536
+  }
+}
